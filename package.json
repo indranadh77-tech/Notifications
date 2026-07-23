@@ -1,0 +1,17 @@
+{
+  "name": "notificationsapp",
+  "version": "1.0.0",
+  "description": "In this project, let's build a **Notifications** app by applying the concepts we have learned till now.",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {}
+}
